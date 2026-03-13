@@ -1,0 +1,46 @@
+.podium { display: flex; align-items: flex-end; justify-content: center; gap: 16px; margin: 32px 0; }
+
+.podium-card {
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+  padding: 24px 28px;
+  border: 1.5px solid #e2e8f0;
+  min-width: 150px;
+  transition: transform 0.2s;
+}
+.podium-card:hover { transform: translateY(-3px); }
+.podium-card.rank-1 { border-color: #fde68a; background: #fffbeb; }
+.podium-card.rank-2 { border-color: #d1d5db; background: #f9fafb; }
+.podium-card.rank-3 { border-color: #fed7aa; background: #fff7ed; }
+
+.podium-medal { font-size: 36px; margin-bottom: 8px; }
+.podium-name { font-weight: 800; font-size: 16px; color: #1e293b; font-family: 'Nunito', sans-serif; }
+.podium-level { font-size: 12px; color: #64748b; margin-bottom: 8px; }
+.podium-pts { font-size: 28px; font-weight: 800; color: #22c55e; font-family: 'Nunito', sans-serif; }
+.podium-label { font-size: 12px; color: #94a3b8; }
+
+.leaderboard-list {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.lb-row {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.15s;
+}
+.lb-row:last-child { border-bottom: none; }
+.lb-row:hover { background: #f8fafc; }
+.lb-row.you { background: #f0fdf4; }
+
+.lb-rank { width: 32px; font-weight: 700; color: #94a3b8; font-size: 15px; }
+.lb-info { flex: 1; }
+.lb-name { font-weight: 700; font-size: 15px; color: #1e293b; }
+.lb-level { font-size: 13px; color: #64748b; }
+.lb-pts { font-weight: 800; font-size: 17px; color: #22c55e; font-family: 'Nunito', sans-serif; }
+.you-tag { color: #22c55e; font-size: 13px; }

@@ -1,0 +1,98 @@
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(135deg, #16a34a 0%, #4ade80 100%);
+  border-radius: 20px;
+  padding: 32px 36px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 800;
+  font-family: 'Nunito', sans-serif;
+  flex-shrink: 0;
+}
+
+.profile-info h1 { font-size: 28px; margin-bottom: 4px; }
+.profile-email { opacity: 0.85; font-size: 15px; margin-bottom: 8px; }
+.profile-level-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.profile-stat-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #f1f5f9;
+}
+
+.psc-icon { font-size: 22px; margin-bottom: 8px; }
+.psc-label { font-size: 13px; color: #64748b; margin-bottom: 4px; }
+.psc-value { font-size: 24px; font-weight: 800; color: #1e293b; font-family: 'Nunito', sans-serif; }
+.psc-date { font-size: 15px; }
+
+.badges-section { margin-bottom: 20px; }
+.badges-section h2 { font-size: 18px; margin-bottom: 16px; }
+
+.badges-full-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.badge-full-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 10px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  text-align: center;
+  transition: all 0.2s;
+}
+.badge-full-card.earned { background: #f0fdf4; border-color: #86efac; }
+.badge-full-card.locked { opacity: 0.4; filter: grayscale(0.7); }
+
+.bfc-icon { font-size: 30px; }
+.bfc-name { font-size: 13px; font-weight: 700; color: #1e293b; }
+.bfc-desc { font-size: 11px; color: #94a3b8; }
+
+.activity-history h2 { font-size: 18px; margin-bottom: 16px; }
+.history-list { display: flex; flex-direction: column; gap: 10px; }
+.history-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.history-item:last-child { border-bottom: none; }
+.history-icon { font-size: 24px; }
+.history-name { font-weight: 600; font-size: 14px; color: #1e293b; }
+.history-time { font-size: 12px; color: #94a3b8; }
+.history-pts { margin-left: auto; font-weight: 700; color: #16a34a; font-size: 14px; }
